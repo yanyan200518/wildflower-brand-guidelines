@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildflower Digital Brand Proposal</title>
+    
+    <!-- Google Fonts: EB Garamond & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"EB Garamond"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-charcoal': '#2B2B2B',
+                        'brand-canvas': '#F7F5F0',
+                        'brand-orange': '#C85A17',
+                        'brand-gray': '#7A8B99',
+                        'brand-green': '#2D5A27',
+                        'brand-sandstone': '#D4C3A3'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling and custom selection color */
+        html { scroll-behavior: smooth; }
+        ::selection { background-color: #D4C3A3; color: #2B2B2B; }
+        
+        /* Custom animations for the hero background */
+        @keyframes subtleZoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        .hero-bg {
+            animation: subtleZoom 20s ease-in-out infinite alternate;
+        }
+
+        /* Swatch hover effects */
+        .color-swatch {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .color-swatch:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+        }
+        .copy-overlay {
+            transition: opacity 0.3s ease;
+        }
+        .color-swatch:hover .copy-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-brand-canvas text-brand-charcoal font-sans antialiased">
+
+    <!-- Toast Notification (Hidden by default) -->
+    <div id="toast" class="fixed top-8 left-1/2 -translate-x-1/2 z-50 bg-brand-charcoal text-white px-8 py-4 rounded-full shadow-2xl transition-all duration-500 opacity-0 -translate-y-8 pointer-events-none flex items-center gap-3">
+        <i class="fa-solid fa-check text-brand-sandstone"></i>
+        <span class="font-sans tracking-widest text-sm uppercase">Copied to Clipboard</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden bg-[#1a1a1a]">
+        <div class="absolute inset-0 z-0">
+            <!-- 3D Architectural Render Vibe -->
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="3D Modern Architecture" class="hero-bg w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#1a1a1a]/50 to-[#1a1a1a]"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto flex flex-col items-center mt-20">
+            <p class="font-sans tracking-[0.4em] text-xs md:text-sm uppercase text-brand-sandstone mb-8 border-b border-brand-sandstone/30 pb-4 inline-block">
+                Interactive Brand Proposal
+            </p>
+            <h1 class="font-serif text-7xl md:text-9xl text-white font-medium mb-8 tracking-tight">
+                Wildflower
+            </h1>
+            <p class="text-2xl md:text-3xl font-serif italic text-stone-300 max-w-2xl mx-auto font-light">
+                Rooted in Quality. Built for Life.
+            </p>
+        </div>
+        
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 text-white/50 animate-bounce">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-6 md:px-12 py-32 space-y-40">
+        
+        <!-- The Masterbrand Concept -->
+        <section class="relative">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5 space-y-8 relative z-10">
+                    <div class="inline-flex items-center gap-4 text-brand-gray">
+                        <span class="h-px w-12 bg-brand-gray"></span>
+                        <h2 class="font-sans tracking-[0.2em] text-xs font-semibold uppercase">The Masterbrand</h2>
+                    </div>
+                    <h3 class="font-serif text-5xl md:text-6xl text-stone-900 leading-tight">Bridging <br/><i class="text-brand-orange">Foundation</i> & <br/><i class="text-brand-green">Nature</i></h3>
+                    <div class="space-y-6 font-sans text-lg text-stone-600 leading-relaxed font-light">
+                        <p>
+                            Wildflower is a premier design, build, and environment firm divided into two specialized branches. We provide a unified, holistic approach to luxury living spaces.
+                        </p>
+                        <p>
+                            Whether we are building custom homes from the ground up in our exclusive subdivisions, or transforming an exterior with breathtaking 3D-planned landscaping, the Wildflower standard remains uncompromising.
+                        </p>
+                    </div>
+                </div>
+                <div class="md:col-span-7 relative">
+                    <div class="absolute -inset-4 bg-white/50 backdrop-blur-sm rounded-3xl -z-10"></div>
+                    <!-- 3D Modern Estate Render -->
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="3D Architecture Render" class="rounded-2xl w-full h-[600px] object-cover shadow-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- The Two Divisions -->
+        <section class="bg-white rounded-[3rem] p-12 md:p-24 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.05)] border border-stone-100">
+            <div class="text-center mb-24">
+                <h2 class="font-serif text-5xl md:text-6xl text-stone-900 mb-6">Our Divisions</h2>
+                <div class="h-px w-24 bg-brand-sandstone mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+                <!-- Development Card -->
+                <div class="group">
+                    <div class="w-20 h-20 rounded-full bg-brand-orange/10 flex items-center justify-center mb-8 transition-transform duration-500 group-hover:scale-110">
+                        <i class="fa-solid fa-building text-brand-orange text-3xl"></i>
+                    </div>
+                    <h3 class="font-serif text-4xl mb-4">Wildflower Development</h3>
+                    <p class="font-serif italic text-2xl text-stone-400 mb-8 border-b border-stone-100 pb-8">"Crafting Homes That Endure."</p>
+                    <p class="font-sans text-stone-600 leading-relaxed mb-8">
+                        At Wildflower Development Group, we are dedicated to building homes that stand the test of time. Our passion lies in creating unique, affordable housing solutions that combat the challenges of everyday inflation, bringing enduring value to every project we undertake.
+                    </p>
+                    <div class="bg-brand-canvas p-6 rounded-2xl border border-stone-200">
+                        <h4 class="font-sans text-xs tracking-widest text-brand-orange uppercase mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-crosshairs"></i> Target Audience
+                        </h4>
+                        <p class="font-sans text-stone-800">Homebuyers, Real Estate Agents, Investors</p>
+                    </div>
+                </div>
+
+                <!-- Landscaping Card -->
+                <div class="group">
+                    <div class="w-20 h-20 rounded-full bg-brand-green/10 flex items-center justify-center mb-8 transition-transform duration-500 group-hover:scale-110">
+                        <i class="fa-solid fa-leaf text-brand-green text-3xl"></i>
+                    </div>
+                    <h3 class="font-serif text-4xl mb-4">Wildflower Landscaping</h3>
+                    <p class="font-serif italic text-2xl text-stone-400 mb-8 border-b border-stone-100 pb-8">"Bringing Your Outdoors to Life."</p>
+                    <p class="font-sans text-stone-600 leading-relaxed mb-8">
+                        Focused on natural transformation. We utilize advanced 3D planning to design and install breathtaking exterior landscapes, custom patios, and luxury outdoor living spaces.
+                    </p>
+                    <div class="bg-brand-canvas p-6 rounded-2xl border border-stone-200">
+                        <h4 class="font-sans text-xs tracking-widest text-brand-green uppercase mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-crosshairs"></i> Target Audience
+                        </h4>
+                        <p class="font-sans text-stone-800">Luxury Homeowners, Custom Builders, Commercial Properties</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Color System -->
+        <section>
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-5xl md:text-6xl text-stone-900 mb-6">The Color System</h2>
+                <p class="font-sans text-stone-500 tracking-wide uppercase text-sm"><i class="fa-regular fa-hand-pointer mr-2"></i>Click any swatch to copy the HEX code</p>
+            </div>
+
+            <div class="space-y-24">
+                <!-- Shared Foundation -->
+                <div>
+                    <div class="flex items-center gap-6 mb-10">
+                        <h4 class="font-sans text-sm tracking-[0.2em] uppercase font-semibold text-stone-800">Shared Foundation</h4>
+                        <div class="h-px bg-stone-300 flex-grow"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Charcoal -->
+                        <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#2B2B2B')">
+                            <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-charcoal text-white">
+                                <div class="copy-overlay absolute inset-0 bg-black/10 opacity-0 flex items-end p-5">
+                                    <span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span>
+                                </div>
+                            </div>
+                            <div class="bg-white p-5 rounded-b-2xl border border-stone-200 border-t-0">
+                                <h4 class="font-serif text-lg text-stone-800 font-semibold">Foundation Charcoal</h4>
+                                <p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#2B2B2B</p>
+                            </div>
+                        </div>
+
+                        <!-- Canvas White (WITH BORDER) -->
+                        <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#F7F5F0')">
+                            <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-canvas text-brand-charcoal border-2 border-b-0 border-[#D4C3A3]">
+                                <div class="copy-overlay absolute inset-0 bg-black/5 opacity-0 flex items-end p-5">
+                                    <span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span>
+                                </div>
+                            </div>
+                            <div class="bg-white p-5 rounded-b-2xl border-2 border-[#D4C3A3] border-t-0 shadow-sm">
+                                <h4 class="font-serif text-lg text-stone-800 font-semibold">Canvas White</h4>
+                                <p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#F7F5F0</p>
+                            </div>
+                        </div>
+
+                        <!-- Architectural White (WITH BORDER) -->
+                        <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#FFFFFF')">
+                            <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-white text-brand-charcoal border-2 border-b-0 border-stone-200">
+                                <div class="copy-overlay absolute inset-0 bg-black/5 opacity-0 flex items-end p-5">
+                                    <span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span>
+                                </div>
+                            </div>
+                            <div class="bg-white p-5 rounded-b-2xl border-2 border-stone-200 border-t-0 shadow-sm">
+                                <h4 class="font-serif text-lg text-stone-800 font-semibold">Architectural White</h4>
+                                <p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#FFFFFF</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                    <!-- Development Accents -->
+                    <div>
+                        <div class="flex items-center gap-6 mb-10">
+                            <h4 class="font-sans text-sm tracking-[0.2em] uppercase font-semibold text-brand-orange">Development</h4>
+                            <div class="h-px bg-brand-orange/30 flex-grow"></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6">
+                            <!-- Orange -->
+                            <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#C85A17')">
+                                <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-orange text-white">
+                                    <div class="copy-overlay absolute inset-0 bg-black/10 opacity-0 flex items-end p-5"><span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span></div>
+                                </div>
+                                <div class="bg-white p-5 rounded-b-2xl border border-stone-200 border-t-0"><h4 class="font-serif text-lg text-stone-800 font-semibold">Terracotta</h4><p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#C85A17</p></div>
+                            </div>
+                            <!-- Gray -->
+                            <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#7A8B99')">
+                                <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-gray text-white">
+                                    <div class="copy-overlay absolute inset-0 bg-black/10 opacity-0 flex items-end p-5"><span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span></div>
+                                </div>
+                                <div class="bg-white p-5 rounded-b-2xl border border-stone-200 border-t-0"><h4 class="font-serif text-lg text-stone-800 font-semibold">Steel Gray</h4><p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#7A8B99</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Landscaping Accents -->
+                    <div>
+                        <div class="flex items-center gap-6 mb-10">
+                            <h4 class="font-sans text-sm tracking-[0.2em] uppercase font-semibold text-brand-green">Landscaping</h4>
+                            <div class="h-px bg-brand-green/30 flex-grow"></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6">
+                            <!-- Green -->
+                            <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#2D5A27')">
+                                <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-green text-white">
+                                    <div class="copy-overlay absolute inset-0 bg-black/10 opacity-0 flex items-end p-5"><span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span></div>
+                                </div>
+                                <div class="bg-white p-5 rounded-b-2xl border border-stone-200 border-t-0"><h4 class="font-serif text-lg text-stone-800 font-semibold">Evergreen</h4><p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#2D5A27</p></div>
+                            </div>
+                            <!-- Sandstone -->
+                            <div class="color-swatch cursor-pointer flex flex-col" onclick="copyHex('#D4C3A3')">
+                                <div class="h-40 w-full rounded-t-2xl flex items-end p-5 relative overflow-hidden bg-brand-sandstone text-brand-charcoal">
+                                    <div class="copy-overlay absolute inset-0 bg-black/5 opacity-0 flex items-end p-5"><span class="text-sm font-medium tracking-widest"><i class="fa-regular fa-copy mr-2"></i>COPY</span></div>
+                                </div>
+                                <div class="bg-white p-5 rounded-b-2xl border border-stone-200 border-t-0"><h4 class="font-serif text-lg text-stone-800 font-semibold">Sandstone</h4><p class="font-sans text-stone-400 text-sm tracking-widest mt-1 uppercase">#D4C3A3</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section class="bg-[#1c1c1c] text-stone-100 rounded-[3rem] p-12 md:p-24 shadow-2xl relative overflow-hidden border border-stone-800">
+            <!-- Decorative background element -->
+            <div class="absolute top-0 right-0 text-brand-sandstone opacity-5 font-serif text-[40rem] leading-none -mt-40 -mr-20 pointer-events-none">
+                W
+            </div>
+
+            <h2 class="font-serif text-5xl md:text-6xl mb-20 relative z-10 text-white">Typography</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 relative z-10 mb-24">
+                <!-- Primary Font -->
+                <div class="space-y-8">
+                    <div class="border-b border-stone-700 pb-6">
+                        <p class="font-sans text-brand-sandstone text-xs tracking-[0.2em] uppercase mb-4">Primary / Headings & Titles</p>
+                        <div class="flex justify-between items-end">
+                            <h3 class="text-4xl font-serif text-white">EB Garamond</h3>
+                            <span class="text-stone-500 font-serif italic text-lg">Serif</span>
+                        </div>
+                    </div>
+                    <p class="font-serif text-7xl md:text-8xl leading-none text-white">Aa</p>
+                    <p class="font-serif text-2xl text-stone-300">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z</p>
+                    <p class="font-serif text-xl text-stone-400 italic">a b c d e f g h i j k l m n o p q r s t u v w x y z</p>
+                </div>
+
+                <!-- Secondary Font -->
+                <div class="space-y-8">
+                    <div class="border-b border-stone-700 pb-6">
+                        <p class="font-sans text-brand-sandstone text-xs tracking-[0.2em] uppercase mb-4">Secondary / Body Content</p>
+                        <div class="flex justify-between items-end">
+                            <h3 class="text-4xl font-sans text-white">Inter</h3>
+                            <span class="text-stone-500 font-sans text-lg">Sans-Serif</span>
+                        </div>
+                    </div>
+                    <p class="font-sans text-7xl md:text-8xl leading-none font-medium text-white">Aa</p>
+                    <p class="font-sans text-lg tracking-widest text-stone-300">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z</p>
+                    <p class="font-sans text-lg tracking-widest text-stone-400">a b c d e f g h i j k l m n o p q r s t u v w x y z</p>
+                </div>
+            </div>
+
+            <!-- TYPOGRAPHY IN ACTION -->
+            <div class="bg-white text-stone-800 p-10 md:p-16 rounded-3xl shadow-xl relative z-10 border border-stone-200">
+                <p class="font-sans text-brand-gray text-xs tracking-[0.2em] uppercase mb-8 border-b border-stone-200 pb-4">Typography in Action</p>
+                
+                <div class="max-w-4xl">
+                    <h3 class="font-serif text-4xl md:text-5xl mb-6 leading-tight text-brand-charcoal">
+                        Designing the Future of <br/> <i class="text-brand-green">Outdoor Living Spaces</i>
+                    </h3>
+                    <p class="font-sans text-xl text-stone-600 leading-relaxed font-light mb-6">
+                        Welcome to the Wildflower standard. Every patio, retaining wall, and garden layout we construct begins with a highly detailed 3D rendering. This ensures that the structural integrity of the build works in perfect harmony with the organic flow of nature. 
+                    </p>
+                    <p class="font-sans text-lg text-stone-500 leading-relaxed font-light border-l-2 border-brand-sandstone pl-6">
+                        "Our goal is not just to build houses or plant trees, but to craft a cohesive environment where the foundation meets the earth seamlessly."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Direction / 3D Render Moodboard -->
+        <section>
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-5xl md:text-6xl text-stone-900 mb-6">Visual Direction</h2>
+                <p class="font-sans text-stone-500 tracking-wide">3D Architectural & Landscape Renderings</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Development 3D Render -->
+                <div class="md:col-span-8 group overflow-hidden rounded-2xl relative shadow-lg h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd64bd40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="3D Architecture" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-8 left-10">
+                        <p class="text-white font-sans text-sm tracking-[0.2em] uppercase font-semibold">Development</p>
+                        <p class="text-stone-300 font-serif italic mt-2 text-2xl">Structural Exteriors</p>
+                    </div>
+                </div>
+                
+                <!-- Landscaping 3D Render -->
+                <div class="md:col-span-4 group overflow-hidden rounded-2xl relative shadow-lg h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1558904541-efa843a96f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="3D Landscaping" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-8 left-8">
+                        <p class="text-white font-sans text-sm tracking-[0.2em] uppercase font-semibold">Landscaping</p>
+                        <p class="text-stone-300 font-serif italic mt-2 text-2xl">Lush Hardscaping</p>
+                    </div>
+                </div>
+                
+                <!-- Masterbrand 3D Render -->
+                <div class="md:col-span-12 group overflow-hidden rounded-2xl relative shadow-lg h-[600px] mt-6">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="3D Materials" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-12 left-12 max-w-2xl">
+                        <p class="text-white font-sans text-sm tracking-[0.2em] uppercase font-semibold">Masterbrand Aesthetics</p>
+                        <p class="text-stone-300 font-serif text-3xl mt-4 leading-relaxed">Premium 3D materials, clean geometric lines, and seamless indoor-outdoor transitions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-charcoal text-stone-400 py-16 mt-20">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-8">
+            <h2 class="font-serif text-3xl text-white">Wildflower</h2>
+            <p class="font-sans text-xs tracking-[0.2em] uppercase text-stone-500">
+                Development & Landscaping Identity Guidelines
+            </p>
+            <p class="font-sans text-sm">© <span id="year"></span> All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Copy to Clipboard Logic -->
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Copy Hex Function
+        function copyHex(hex) {
+            // Create a temporary textarea to copy from (works securely in iframes)
+            const textArea = document.createElement("textarea");
+            textArea.value = hex;
+            document.body.appendChild(textArea);
+            textArea.select();
+            
+            try {
+                document.execCommand('copy');
+                showToast();
+            } catch (err) {
+                console.error('Failed to copy', err);
+            }
+            
+            document.body.removeChild(textArea);
+        }
+
+        // Show/Hide Toast Notification
+        function showToast() {
+            const toast = document.getElementById('toast');
+            
+            // Show
+            toast.classList.remove('opacity-0', '-translate-y-8', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            // Hide after 2 seconds
+            setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', '-translate-y-8', 'pointer-events-none');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
+```
